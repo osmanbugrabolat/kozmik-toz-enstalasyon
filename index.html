@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kozmik Toz Sanatı - Özel Motor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-layer">
+        <h1 class="title">Kozmik Toz</h1>
+        <p class="subtitle" id="status-text">Kamera başlatılıyor...</p>
+    </div>
+
+    <video id="webcam" autoplay playsinline></video>
+    <canvas id="art-canvas"></canvas>
+
+    <script src="art_engine.js"></script>
+    <script src="audio_engine.js"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
